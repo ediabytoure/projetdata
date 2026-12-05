@@ -1,0 +1,7 @@
+Date de référence : 2026-11-18
+Pétitions analysées : 5213 ; exclues : 22
+Variance expliquée : 71.91%
+Inertie k-means : 7436.43
+Groupe 0 : 3808 pétitions ; médianes (votes, ancienneté en jours, longueur en caractères) : [74.0, 336.0, 1760.0]
+Groupe 1 : 4 pétitions ; médianes (votes, ancienneté en jours, longueur en caractères) : [899497.5, 217.0, 3011.5]
+Groupe 2 : 1401 pétitions ; médianes (votes, ancienneté en jours, longueur en caractères) : [39.0, 1409.0, 985.0]
