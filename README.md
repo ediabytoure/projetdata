@@ -12,4 +12,4 @@ Projet d'ingénierie des données : préparation, stockage relationnel et graphe
 Démarrage : `python3 import_sql.py` (Python standard). Les autres étapes sont détaillées dans SCRIPT.md et ANALYSE.md.
 
 
-Sources de travail : CSV et documents Markdown initiaux, supports Projet Data, Bases de données relationnelles et Cartographie/Classification, remarques du professeur. Aucune source externe consultée.
+
